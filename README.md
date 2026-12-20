@@ -10,7 +10,7 @@
   <a href="#第一次连接主播">首次连接</a> ·
   <a href="#产品展示">产品展示</a> ·
   <a href="#本次更新">0.4.3 更新</a> ·
-  <a href="https://frostynight.top/furryup/desktop-pet">官方网站</a>
+  <a href="https://furryup.cn/desktop-pet">官方网站</a>
 </p>
 
 FurryUP 桌宠（FurryUP Desktop Pet）是 FurryUP Studio 的粉丝客户端。主播在 Studio 发布角色，把分享连接发给粉丝。你在桌宠里确认连接后，就能在桌面上看到这个角色，无需自己准备模型。主播可以发送表情、文字和开播提醒，你可以分别决定接收哪些互动。
@@ -103,4 +103,4 @@ FurryUP 桌宠（FurryUP Desktop Pet）是 FurryUP Studio 的粉丝客户端。�
 
 这里提供客户端安装包、截图和版本说明。GitHub 自动生成的 **Source code** 压缩包只包含公开展示材料。安装桌宠请选择上方 EXE 或 MSI。客户端使用官网更新服务，产品源码与角色源文件保持私有。
 
-发行主体为苏州工业园区夜霜文化创意工作室（个体工商户）。图标、角色形象和截图用于产品展示。使用问题可通过客服邮箱反馈。[联系夜霜工作室](mailto:yeshuang@frostynight.cn) · [官网隐私说明](https://frostynight.top/furryup/desktop-pet#privacy)
+发行主体为苏州工业园区夜霜文化创意工作室（个体工商户）。图标、角色形象和截图用于产品展示。使用问题可通过客服邮箱反馈。[联系夜霜工作室](mailto:hi@furryup.cn) · [官网隐私说明](https://furryup.cn/legal#privacy)
